@@ -166,6 +166,8 @@
         nexterp: git@github.com:NextERP-Romania/reporting-engine.git
     merges:
         - oca 19.0
+        # base_comment_template: render for users outside Mail Template Editor
+        - oca refs/pull/1261/head
     target: nexterp 19.0
 
 ./sale-blanket:
